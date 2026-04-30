@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let people={
+            name:"kim",
+            age:23,
+            location:"Kiyumba",
+        }
+        console.log(people)
+        console.log(people.name)
+        document.write("hello,My name is: "+people.name+".I am "+people.age+"years old!")
+
+        // create object instane using new keyword
+
+        function students(name,age,location,level){
+            this.name=name,
+            this.age=age,
+            this.location=location,
+            this.level=level
+        }
+        let std=new students("peter",20,"kiyumba",4)
+        console.log(std)
+        console.log(std.name)
+        console.log(std.age)
+        console.log(std.location)
+        console.log(std.level)
+        
+    </script>
+</body>
+</html>
